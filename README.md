@@ -22,7 +22,7 @@ Import the package [Particle-System-Unity/Package/Particle_System.unitypackage](
 
 
 ### IDE/Game engine : 
-Unity 6.6 (6000.6.12f1)
+Unity 6.7 LTS (6000.7.1f1)
 
 
 
@@ -74,5 +74,5 @@ Unity 6.6 (6000.6.12f1)
 &nbsp;
 
 
-© 2017-2026. Developed by Bharath Vishal G (https://github.com/BharathVishal).
+© 2017-2027. Developed by Bharath Vishal G (https://github.com/BharathVishal).
 Thank you. :slightly_smiling_face:
